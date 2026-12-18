@@ -595,3 +595,18 @@ itens:
     planoPago: ""
     verificadoEm: "2026-12-18"
     tutoriais: []
+
+  - nome: "Transcrever briefing (Colab + Whisper)"
+    tipo: "Notebook"
+    funcao: "Transcrever vídeo ou áudio em português"
+    descricao: "Notebook do Google Colab (feito por nós) que transcreve a gravação da reunião de briefing com o cliente, usando o Whisper. Abra, troque para GPU, rode as células, suba o arquivo e baixe o .txt. Depois cole o texto no Claude para preencher a ficha do cliente. Avise o cliente que a reunião será gravada."
+    link: "https://colab.research.google.com/github/oracaobomdiajesus-art/central-ferramentas/blob/main/public/notebooks/transcrever-briefing.ipynb"
+    projetos:
+      - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+    planoGratis: "ilimitado"
+    limiteGratis: "sujeito ao limite de uso da GPU gratuita do Colab"
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
