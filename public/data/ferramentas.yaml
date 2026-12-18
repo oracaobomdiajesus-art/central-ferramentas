@@ -469,3 +469,129 @@ itens:
     planoPago: ""
     verificadoEm: "2026-12-18"
     tutoriais: []
+
+  - nome: "Higgsfield"
+    tipo: "Plataforma"
+    funcao: "IA de imagem e vídeo (vários modelos)"
+    descricao: "Reúne vários modelos de imagem e vídeo numa só tela, por créditos. O plano gratuito tem marca d'água e não permite uso comercial; para cliente, só no plano pago. Regra do curso: use IA nas postagens e produtos, revise o texto dentro da imagem (a IA erra) e não use IA na galeria do perfil nem para foto de comida."
+    link: "https://higgsfield.ai"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+    planoGratis: "limitado"
+    limiteGratis: "teste com marca d'água e sem uso comercial"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Leonardo AI"
+    tipo: "Plataforma"
+    funcao: "Gerar e melhorar imagens com IA"
+    descricao: "Gera e refina imagens a partir de texto ou de uma foto de referência. Boa para fundos e artes de apoio. Regra do curso: use IA nas postagens e produtos, revise o texto dentro da imagem (a IA erra) e não use IA na galeria do perfil nem para foto de comida."
+    link: "https://leonardo.ai"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Adobe Express"
+    tipo: "Plataforma"
+    funcao: "Editar imagens e criar artes"
+    descricao: "Editor online de artes e fotos, com remoção de fundo e modelos. Alternativa ao Canva."
+    link: "https://new.express.adobe.com"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Remove.bg"
+    tipo: "Serviço"
+    funcao: "Remover fundo de fotos"
+    descricao: "Tira o fundo de uma foto em segundos. Útil para fotos de produto e para trocar o fundo no Canva."
+    link: "https://www.remove.bg"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Photoroom"
+    tipo: "Plataforma"
+    funcao: "Fotos de produto e remoção de fundo"
+    descricao: "Remove o fundo e monta foto de produto com fundo limpo ou cenário, pelo celular ou pelo site."
+    link: "https://www.photoroom.com"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Upscayl"
+    tipo: "App"
+    funcao: "Aumentar a qualidade da imagem"
+    descricao: "Programa gratuito para computador que aumenta a resolução e a nitidez de imagens pequenas ou borradas."
+    link: "https://upscayl.org"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Dreamina (CapCut)"
+    tipo: "Plataforma"
+    funcao: "Gerar imagens e vídeos com IA"
+    descricao: "Gerador de imagem e vídeo da CapCut, alternativa ao Higgsfield. Revise o uso comercial no plano que você usar. Regra do curso: use IA nas postagens e produtos, revise o texto dentro da imagem (a IA erra) e não use IA na galeria do perfil nem para foto de comida."
+    link: "https://dreamina.capcut.com"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Pixabay"
+    tipo: "Banco de imagens"
+    funcao: "Fotos e vídeos livres de direitos"
+    descricao: "Banco de imagens gratuito, usado para complementar fotos que o cliente não tem. Confira a licença de cada arquivo."
+    link: "https://pixabay.com"
+    projetos:
+      - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "3 - Catálogo de produtos"
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
