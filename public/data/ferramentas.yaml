@@ -6,6 +6,9 @@ itens:
     link: "https://manychat.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "Execuções semanais e mensais"
     planoGratis: "limitado"
     limiteGratis: "até 1.000 contatos, com recursos básicos de automação"
     planoPago: "a partir de ~US$15/mês (varia conforme número de contatos)"
@@ -19,6 +22,9 @@ itens:
     link: "https://metricool.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "Execuções semanais e mensais"
     planoGratis: "limitado"
     limiteGratis: "1 marca/perfil, com funções básicas de agendamento e métricas"
     planoPago: "a partir de ~US$18/mês (planos variam por número de marcas e recursos)"
@@ -32,6 +38,9 @@ itens:
     link: "https://business.facebook.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "5 - Postagens"
+      - "Execuções semanais e mensais"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: "Sem mensalidade fixa — só o investimento em anúncios, que é variável"
@@ -45,6 +54,8 @@ itens:
     link: "https://www.localfalcon.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "Relatório mensal"
     planoGratis: "limitado"
     limiteGratis: "alguns escaneamentos de teste grátis ao criar a conta"
     planoPago: "a partir de ~US$20/mês (ou pacotes avulsos por escaneamento)"
@@ -58,6 +69,9 @@ itens:
     link: "https://search.google.com/search-console"
     projetos:
       - "GMN"
+    etapas:
+      - "Site do cliente"
+      - "Relatório mensal"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -71,6 +85,8 @@ itens:
     link: "https://whitespark.ca/local-citation-finder/"
     projetos:
       - "GMN"
+    etapas:
+      - "Diretórios e NAP"
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por conta"
     planoPago: "a partir de ~US$30/mês"
@@ -84,6 +100,8 @@ itens:
     link: "https://tngleads.com.br/alunos"
     projetos:
       - "GMN"
+    etapas:
+      - "Prospecção e venda"
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -97,6 +115,9 @@ itens:
     link: "https://casadosdados.com.br/"
     projetos:
       - "GMN"
+    etapas:
+      - "Prospecção e venda"
+      - "Fechamento e contrato"
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -110,6 +131,8 @@ itens:
     link: "https://phantombuster.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "Prospecção e venda"
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -123,6 +146,9 @@ itens:
     link: "https://app.gbpcheck.com/"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "Relatório mensal"
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -136,6 +162,8 @@ itens:
     link: "https://app.neilpatel.com/pt/ubersuggest/overview"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por dia"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -149,6 +177,8 @@ itens:
     link: "https://pt.semrush.com/analytics/keywordoverview/?db=br"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por dia"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -162,6 +192,8 @@ itens:
     link: "https://googlesitestemplates.com.br/"
     projetos:
       - "GMN"
+    etapas:
+      - "Site do cliente"
     planoGratis: "limitado"
     limiteGratis: "há pacote de ícones gratuito mencionado no material; templates completos parecem pagos — conferir no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -175,6 +207,8 @@ itens:
     link: "https://pt.foursquare.com/login"
     projetos:
       - "GMN"
+    etapas:
+      - "Diretórios e NAP"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -188,6 +222,8 @@ itens:
     link: "https://www.notion.so/web-clipper"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -201,6 +237,8 @@ itens:
     link: ""
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -214,6 +252,8 @@ itens:
     link: ""
     projetos:
       - "GMN"
+    etapas:
+      - "Site do cliente"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -227,6 +267,10 @@ itens:
     link: "https://app.notion.com/p/b97c3f94085f8244af9b0127637f3610"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "Prospecção e venda"
+      - "Fechamento e contrato"
     planoGratis: "nenhum"
     limiteGratis: ""
     planoPago: "comprado (360)"
@@ -240,6 +284,10 @@ itens:
     link: ""
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "Prospecção e venda"
+      - "Relatório mensal"
     planoGratis: "nenhum"
     limiteGratis: ""
     planoPago: "R$ 67 por mês"
@@ -253,6 +301,9 @@ itens:
     link: "https://trello.com"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "Execuções semanais e mensais"
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com limites por espaço de trabalho"
     planoPago: "não verificado — conferir no site"
@@ -266,6 +317,12 @@ itens:
     link: "https://www.canva.com"
     projetos:
       - "GMN"
+    etapas:
+      - "2 - Identidade do perfil"
+      - "3 - Catálogo de produtos"
+      - "4 - Placa QR Code"
+      - "5 - Postagens"
+      - "Prospecção e venda"
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com recursos básicos"
     planoPago: "não verificado — conferir no site"
@@ -279,6 +336,8 @@ itens:
     link: "https://www.autentique.com.br"
     projetos:
       - "GMN"
+    etapas:
+      - "Fechamento e contrato"
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -292,6 +351,9 @@ itens:
     link: "https://www.asaas.com"
     projetos:
       - "GMN"
+    etapas:
+      - "Fechamento e contrato"
+      - "Execuções semanais e mensais"
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -305,6 +367,10 @@ itens:
     link: "https://contate.me"
     projetos:
       - "GMN"
+    etapas:
+      - "2 - Identidade do perfil"
+      - "Site do cliente"
+      - "Relatório mensal"
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -318,6 +384,8 @@ itens:
     link: "https://bitly.com"
     projetos:
       - "GMN"
+    etapas:
+      - "Relatório mensal"
     planoGratis: "limitado"
     limiteGratis: "versão gratuita com contagem básica de cliques"
     planoPago: "não verificado — conferir no site"
@@ -331,6 +399,8 @@ itens:
     link: "https://www.supernormal.com"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -344,6 +414,10 @@ itens:
     link: "https://chatgpt.com"
     projetos:
       - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "3 - Catálogo de produtos"
+      - "5 - Postagens"
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com limites de uso"
     planoPago: "não verificado — conferir no site"
@@ -357,6 +431,9 @@ itens:
     link: "https://analytics.google.com"
     projetos:
       - "GMN"
+    etapas:
+      - "Site do cliente"
+      - "Relatório mensal"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -370,6 +447,8 @@ itens:
     link: "https://www.nfse.gov.br"
     projetos:
       - "GMN"
+    etapas:
+      - "Fechamento e contrato"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -383,6 +462,8 @@ itens:
     link: "https://docs.google.com/spreadsheets/d/1j8-VT3vNHCyYe5HylXi3R1RPzPINHXJ38lcJtwCp9Xk/edit"
     projetos:
       - "GMN"
+    etapas:
+      - "Execuções semanais e mensais"
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
