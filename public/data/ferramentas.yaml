@@ -9,6 +9,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "Execuções semanais e mensais"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Automação de WhatsApp e Instagram só depois de ter clientes recorrentes."
     planoGratis: "limitado"
     limiteGratis: "até 1.000 contatos, com recursos básicos de automação"
     planoPago: "a partir de ~US$15/mês (varia conforme número de contatos)"
@@ -25,6 +27,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "Execuções semanais e mensais"
+    assinatura: "Só quando precisar"
+    condicaoAssinatura: "O grátis tem 1 marca e até 20 publicações por mês. Assine quando tiver o 2º cliente com postagens agendadas."
     planoGratis: "limitado"
     limiteGratis: "1 marca/perfil, com funções básicas de agendamento e métricas"
     planoPago: "a partir de ~US$18/mês (planos variam por número de marcas e recursos)"
@@ -41,6 +45,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "Execuções semanais e mensais"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: "Sem mensalidade fixa — só o investimento em anúncios, que é variável"
@@ -56,6 +62,8 @@ itens:
       - "GMN"
     etapas:
       - "Relatório mensal"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Só para relatório avançado de posição no mapa, quando for vender isso."
     planoGratis: "limitado"
     limiteGratis: "alguns escaneamentos de teste grátis ao criar a conta"
     planoPago: "a partir de ~US$20/mês (ou pacotes avulsos por escaneamento)"
@@ -72,6 +80,8 @@ itens:
     etapas:
       - "Site do cliente"
       - "Relatório mensal"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -87,6 +97,8 @@ itens:
       - "GMN"
     etapas:
       - "Diretórios e NAP"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Os diretórios do curso são gratuitos; veja se precisa antes de pagar."
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por conta"
     planoPago: "a partir de ~US$30/mês"
@@ -102,6 +114,8 @@ itens:
       - "GMN"
     etapas:
       - "Prospecção e venda"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Ferramenta antiga, descontinuada no curso."
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -118,6 +132,8 @@ itens:
     etapas:
       - "Prospecção e venda"
       - "Fechamento e contrato"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o que é grátis na consulta de empresas."
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -133,6 +149,8 @@ itens:
       - "GMN"
     etapas:
       - "Prospecção e venda"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Automação de leads; o risco de bloqueio é alto e não é necessária no começo."
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -149,6 +167,8 @@ itens:
     etapas:
       - "1 - Planejamento e coleta de dados"
       - "Relatório mensal"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o plano e o que cada um libera antes de assinar."
     planoGratis: "limitado"
     limiteGratis: "não verificado nesta sessão — conferir condições atuais no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -164,6 +184,8 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "O TNG Pesquisa e o ChatGPT cobrem o estudo de palavras-chave no começo."
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por dia"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -179,6 +201,8 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Caro para iniciante; use o TNG Pesquisa."
     planoGratis: "limitado"
     limiteGratis: "número reduzido de buscas grátis por dia"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -194,6 +218,8 @@ itens:
       - "GMN"
     etapas:
       - "Site do cliente"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Antiga: site hoje é feito com IA."
     planoGratis: "limitado"
     limiteGratis: "há pacote de ícones gratuito mencionado no material; templates completos parecem pagos — conferir no site"
     planoPago: "não verificado nesta sessão — conferir no site"
@@ -209,6 +235,8 @@ itens:
       - "GMN"
     etapas:
       - "Diretórios e NAP"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Cadastro gratuito do negócio."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -224,6 +252,8 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -239,6 +269,8 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -254,6 +286,8 @@ itens:
       - "GMN"
     etapas:
       - "Site do cliente"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -271,6 +305,8 @@ itens:
       - "1 - Planejamento e coleta de dados"
       - "Prospecção e venda"
       - "Fechamento e contrato"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Já comprado."
     planoGratis: "nenhum"
     limiteGratis: ""
     planoPago: "comprado (360)"
@@ -288,6 +324,8 @@ itens:
       - "1 - Planejamento e coleta de dados"
       - "Prospecção e venda"
       - "Relatório mensal"
+    assinatura: "Assinar agora"
+    condicaoAssinatura: "R$ 67/mês. Vale assim que for prospectar ou gerar o primeiro relatório."
     planoGratis: "nenhum"
     limiteGratis: ""
     planoPago: "R$ 67 por mês"
@@ -304,6 +342,8 @@ itens:
     etapas:
       - "1 - Planejamento e coleta de dados"
       - "Execuções semanais e mensais"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "O plano grátis resolve com poucos clientes."
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com limites por espaço de trabalho"
     planoPago: "não verificado — conferir no site"
@@ -323,6 +363,8 @@ itens:
       - "4 - Placa QR Code"
       - "5 - Postagens"
       - "Prospecção e venda"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Grátis basta enquanto não precisar de elementos Pro."
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com recursos básicos"
     planoPago: "não verificado — conferir no site"
@@ -338,6 +380,8 @@ itens:
       - "GMN"
     etapas:
       - "Fechamento e contrato"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o limite do grátis antes de fechar o 1º contrato."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -354,6 +398,8 @@ itens:
     etapas:
       - "Fechamento e contrato"
       - "Execuções semanais e mensais"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira as taxas por cobrança antes de usar na recorrência."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -371,6 +417,8 @@ itens:
       - "2 - Identidade do perfil"
       - "Site do cliente"
       - "Relatório mensal"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Comece no grátis; confira o limite no site."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -386,6 +434,8 @@ itens:
       - "GMN"
     etapas:
       - "Relatório mensal"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "A versão grátis conta os cliques do link do WhatsApp."
     planoGratis: "limitado"
     limiteGratis: "versão gratuita com contagem básica de cliques"
     planoPago: "não verificado — conferir no site"
@@ -401,6 +451,8 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o limite do grátis. O notebook do Colab faz a transcrição sem custo."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -418,6 +470,8 @@ itens:
       - "1 - Planejamento e coleta de dados"
       - "3 - Catálogo de produtos"
       - "5 - Postagens"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "O grátis basta para começar."
     planoGratis: "limitado"
     limiteGratis: "plano gratuito com limites de uso"
     planoPago: "não verificado — conferir no site"
@@ -434,6 +488,8 @@ itens:
     etapas:
       - "Site do cliente"
       - "Relatório mensal"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -449,6 +505,8 @@ itens:
       - "GMN"
     etapas:
       - "Fechamento e contrato"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito. Exige CNPJ ativo."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -464,6 +522,8 @@ itens:
       - "GMN"
     etapas:
       - "Execuções semanais e mensais"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Sua planilha no Google Drive."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -479,6 +539,8 @@ itens:
       - "GMN"
     etapas:
       - "5 - Postagens"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "O grátis tem marca d'água e não permite uso comercial. Só vale se for vender vídeo curto."
     planoGratis: "limitado"
     limiteGratis: "teste com marca d'água e sem uso comercial"
     planoPago: "não verificado — conferir no site"
@@ -495,6 +557,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Use só se o Canva não resolver a imagem."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -511,6 +575,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "O grátis basta como alternativa ao Canva."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -527,6 +593,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o limite do grátis; o Canva também remove fundo (Pro)."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -543,6 +611,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Conferir antes de assinar"
+    condicaoAssinatura: "Confira o limite do grátis."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -559,6 +629,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito, no computador."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -574,6 +646,8 @@ itens:
       - "GMN"
     etapas:
       - "5 - Postagens"
+    assinatura: "Não assinar agora"
+    condicaoAssinatura: "Teste no grátis; confira o uso comercial antes de entregar ao cliente."
     planoGratis: "limitado"
     limiteGratis: "não verificado — conferir no site"
     planoPago: "não verificado — conferir no site"
@@ -590,6 +664,8 @@ itens:
     etapas:
       - "5 - Postagens"
       - "3 - Catálogo de produtos"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Gratuito. Confira a licença de cada arquivo."
     planoGratis: "ilimitado"
     limiteGratis: ""
     planoPago: ""
@@ -605,8 +681,27 @@ itens:
       - "GMN"
     etapas:
       - "1 - Planejamento e coleta de dados"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Grátis, com o limite de uso da GPU do Colab."
     planoGratis: "ilimitado"
     limiteGratis: "sujeito ao limite de uso da GPU gratuita do Colab"
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Abrir CNPJ (Portal do Empreendedor)"
+    tipo: "Serviço"
+    funcao: "Formalizar a empresa para emitir nota fiscal"
+    descricao: "Portal oficial do governo para abrir o CNPJ como MEI. ATENÇÃO: não existe ocupação genérica de marketing digital no MEI, e parte dos serviços de gestão de redes sociais pode exigir Microempresa (ME). Confira as atividades permitidas no portal e, se tiver dúvida, converse com um contador antes de abrir."
+    link: "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+    projetos:
+      - "GMN"
+    etapas:
+      - "Fechamento e contrato"
+    assinatura: "Fazer antes do 1º cliente"
+    condicaoAssinatura: "Resolva antes de emitir a 1ª nota. Veja se a sua atividade cabe no MEI ou se precisa de ME."
+    planoGratis: "ilimitado"
+    limiteGratis: "abrir MEI é gratuito; depois há a mensalidade (DAS)"
     planoPago: ""
     verificadoEm: "2026-12-18"
     tutoriais: []

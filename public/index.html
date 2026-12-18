@@ -380,7 +380,7 @@ function renderSites() {
   `).join("");
 }
 
-let filtroAtivo = { tipo: null, funcao: null, projeto: null, etapa: null };
+let filtroAtivo = { tipo: null, funcao: null, projeto: null, etapa: null, assinatura: null };
 let termoBusca = "";
 
 function valoresUnicos(campo) {
@@ -402,7 +402,8 @@ function renderFiltros() {
     { chave: "tipo", label: "Tipo", valores: valoresUnicos("tipo") },
     { chave: "funcao", label: "Função", valores: valoresUnicos("funcao") },
     { chave: "projeto", label: "Diretório", valores: valoresUnicos("projetos") },
-    { chave: "etapa", label: "Etapa do processo", valores: valoresUnicos("etapas") }
+    { chave: "etapa", label: "Etapa do processo", valores: valoresUnicos("etapas") },
+    { chave: "assinatura", label: "Quando assinar", valores: valoresUnicos("assinatura") }
   ];
   const html = grupos.map(g => `
     <div class="filter-group">
@@ -411,7 +412,7 @@ function renderFiltros() {
         ${g.valores.map(v => `<span class="chip ${filtroAtivo[g.chave] === v ? "active" : ""}" data-grupo="${g.chave}" data-valor="${v}">${v}</span>`).join("")}
       </div>
     </div>
-  `).join("") + `<button class="clear-filters ${(filtroAtivo.tipo || filtroAtivo.funcao || filtroAtivo.projeto || filtroAtivo.etapa) ? "show" : ""}" id="limpar-filtros">Limpar filtros</button>`;
+  `).join("") + `<button class="clear-filters ${(filtroAtivo.tipo || filtroAtivo.funcao || filtroAtivo.projeto || filtroAtivo.etapa || filtroAtivo.assinatura) ? "show" : ""}" id="limpar-filtros">Limpar filtros</button>`;
   $("filtros").innerHTML = html;
 
   document.querySelectorAll(".chip").forEach(chip => {
@@ -426,7 +427,7 @@ function renderFiltros() {
   const limpar = $("limpar-filtros");
   if (limpar) {
     limpar.addEventListener("click", () => {
-      filtroAtivo = { tipo: null, funcao: null, projeto: null, etapa: null };
+      filtroAtivo = { tipo: null, funcao: null, projeto: null, etapa: null, assinatura: null };
       renderFiltros();
       renderLista();
     });
@@ -456,6 +457,7 @@ function renderLista() {
     if (filtroAtivo.funcao && f.funcao !== filtroAtivo.funcao) return false;
     if (filtroAtivo.projeto && !(f.projetos || []).includes(filtroAtivo.projeto)) return false;
     if (filtroAtivo.etapa && !(f.etapas || []).includes(filtroAtivo.etapa)) return false;
+    if (filtroAtivo.assinatura && f.assinatura !== filtroAtivo.assinatura) return false;
     return true;
   });
 
@@ -484,6 +486,7 @@ function renderLista() {
       ` : ""}
       <p class="tool-desc">${f.descricao}</p>
       <div class="plan-row">${planoBadges(f)}</div>
+      ${f.assinatura ? `<p class="tool-desc"><b>💳 ${f.assinatura}.</b> ${f.condicaoAssinatura || ""}</p>` : ""}
       <p class="verified-note">Verificado em: ${f.verificadoEm}</p>
       ${f.tutoriais.length > 0 ? `
         <div class="tutorials">
