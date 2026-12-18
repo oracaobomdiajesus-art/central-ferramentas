@@ -146,6 +146,8 @@
     font-size: 0.72rem; font-weight: 600; padding: 2px 9px; border-radius: 999px;
     background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
   }
+  .etapas-box { margin: 6px 0 2px; }
+  .etapas-box summary { cursor: pointer; font-size: 0.85rem; color: var(--accent); padding: 4px 0; }
   .tag.tag-projeto { background: var(--surface-2); color: var(--accent); border-color: var(--accent); }
   .tool-desc { color: var(--ink); font-size: 0.88rem; margin: 0 0 10px; max-width: 68ch; }
 
@@ -473,8 +475,13 @@ function renderLista() {
         <span class="tag">${f.tipo}</span>
         <span class="tag">${f.funcao}</span>
         ${(f.projetos || []).map(p => `<span class="tag tag-projeto">${p}</span>`).join("")}
-        ${(f.etapas || []).map(e => `<span class="tag">📍 ${e}</span>`).join("")}
       </div>
+      ${(f.etapas || []).length ? `
+        <details class="etapas-box">
+          <summary>📍 Etapas (${f.etapas.length})</summary>
+          <div class="tool-tags">${f.etapas.map(e => `<span class="tag">${e}</span>`).join("")}</div>
+        </details>
+      ` : ""}
       <p class="tool-desc">${f.descricao}</p>
       <div class="plan-row">${planoBadges(f)}</div>
       <p class="verified-note">Verificado em: ${f.verificadoEm}</p>
