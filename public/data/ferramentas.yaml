@@ -80,7 +80,7 @@ itens:
   - nome: "TNGLeads"
     tipo: "Plataforma"
     funcao: "Captação de Leads — Extração B2B"
-    descricao: "Extrai leads B2B qualificados e permite montar campanhas — com um clique dá pra conseguir centenas de números de WhatsApp. Indicada no curso (Tiago), seção Captação de Leads."
+    descricao: "ANTIGA: o curso descontinuou esta ferramenta. Para pesquisa de demanda use o TNG Pesquisa. Antes: extraía leads B2B e permitia montar campanhas."
     link: "https://tngleads.com.br/alunos"
     projetos:
       - "GMN"
@@ -158,7 +158,7 @@ itens:
   - nome: "Google Sites Templates (BR)"
     tipo: "Marketplace"
     funcao: "Modelos Premium de Site"
-    descricao: "Modelos premium de Google Sites em português, com pacotes de ícones — indicado no curso (Tiago) como alternativa rápida de site."
+    descricao: "ANTIGA: o curso não recomenda mais Google Sites. Hoje o site do cliente é feito com IA. Mais trabalhoso; só como alternativa."
     link: "https://googlesitestemplates.com.br/"
     projetos:
       - "GMN"
@@ -218,4 +218,173 @@ itens:
     limiteGratis: ""
     planoPago: ""
     verificadoEm: "2026-09-20"
+    tutoriais: []
+
+  - nome: "Template 360 - Gestão Google Meu Negócio"
+    tipo: "Template"
+    funcao: "Processos, CRM, scripts e contrato"
+    descricao: "Template do Notion com planejador, CRM, Script de Vendas, modelo de contrato e modelo de proposta. Base do processo do executor."
+    link: "https://app.notion.com/p/b97c3f94085f8244af9b0127637f3610"
+    projetos:
+      - "GMN"
+    planoGratis: "nenhum"
+    limiteGratis: ""
+    planoPago: "comprado (360)"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "TNG Pesquisa"
+    tipo: "Plataforma"
+    funcao: "Pesquisa de demanda e relatório"
+    descricao: "A COMPRAR. Mostra quantas pessoas buscam um serviço em cada cidade, com volume mensal e custo por clique; ranqueia nichos, gera relatório em PDF e cria links de WhatsApp com contagem. Não gera lista de leads nem faz disparo."
+    link: ""
+    projetos:
+      - "GMN"
+    planoGratis: "nenhum"
+    limiteGratis: ""
+    planoPago: "R$ 67 por mês"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Trello"
+    tipo: "Plataforma"
+    funcao: "Quadros dos clientes e organização"
+    descricao: "Um quadro por cliente numerado (01, 02, 03) com Sobre a empresa, Planejamento, Operacional, Temas para postagens, Postagens do mês e Atualizações. Quadro Organização com o funil."
+    link: "https://trello.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "plano gratuito com limites por espaço de trabalho"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Canva"
+    tipo: "Plataforma"
+    funcao: "Artes, postagens e proposta"
+    descricao: "Artes de produtos, postagens, placa QR Code e a proposta comercial."
+    link: "https://www.canva.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "plano gratuito com recursos básicos"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Autentique"
+    tipo: "Plataforma"
+    funcao: "Assinatura digital do contrato"
+    descricao: "Assinatura digital do contrato de prestação de serviços na etapa de fechamento."
+    link: "https://www.autentique.com.br"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Asaas"
+    tipo: "Plataforma"
+    funcao: "Cobrança recorrente"
+    descricao: "Cobrança mensal automática (Pix, boleto ou cartão) da recorrência."
+    link: "https://www.asaas.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Contate.me"
+    tipo: "Plataforma"
+    funcao: "Link de WhatsApp com contagem"
+    descricao: "Link de WhatsApp com contagem de cliques para o perfil, o site e o relatório."
+    link: "https://contate.me"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Bitly"
+    tipo: "Plataforma"
+    funcao: "Encurtador com contagem de cliques"
+    descricao: "Conta os cliques do link do WhatsApp na versão gratuita; entra no relatório."
+    link: "https://bitly.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "versão gratuita com contagem básica de cliques"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Supernormal"
+    tipo: "Plataforma"
+    funcao: "Gravar e transcrever o briefing"
+    descricao: "Grava e transcreve o briefing por vídeo com o cliente."
+    link: "https://www.supernormal.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "não verificado — conferir no site"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "ChatGPT"
+    tipo: "Plataforma"
+    funcao: "Textos, perguntas e palavras-chave"
+    descricao: "Descrições de produtos e serviços, perguntas e respostas e estudo de palavras-chave."
+    link: "https://chatgpt.com"
+    projetos:
+      - "GMN"
+    planoGratis: "limitado"
+    limiteGratis: "plano gratuito com limites de uso"
+    planoPago: "não verificado — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Google Analytics"
+    tipo: "Plataforma"
+    funcao: "Visitas do site"
+    descricao: "Acompanha as visitas ao site do cliente."
+    link: "https://analytics.google.com"
+    projetos:
+      - "GMN"
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Portal da NFS-e"
+    tipo: "Serviço"
+    funcao: "Emitir nota fiscal de serviço"
+    descricao: "Portal nacional para emitir a nota fiscal dos serviços prestados."
+    link: "https://www.nfse.gov.br"
+    projetos:
+      - "GMN"
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Planilha [GMN] ATIVIDADES - 2026"
+    tipo: "Planilha"
+    funcao: "Atividades recorrentes dos clientes"
+    descricao: "Controle das atividades recorrentes de cada cliente."
+    link: "https://docs.google.com/spreadsheets/d/1j8-VT3vNHCyYe5HylXi3R1RPzPINHXJ38lcJtwCp9Xk/edit"
+    projetos:
+      - "GMN"
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-18"
     tutoriais: []
