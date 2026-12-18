@@ -28,11 +28,11 @@ itens:
       - "5 - Postagens"
       - "Execuções semanais e mensais"
     assinatura: "Só quando precisar"
-    condicaoAssinatura: "O grátis tem 1 marca e até 20 publicações por mês. Assine quando tiver o 2º cliente com postagens agendadas."
+    condicaoAssinatura: "Regra: cada cliente é uma marca na sua conta (você agenda tudo num login só). O grátis tem 1 marca e 20 posts por mês e serve para o 1º cliente. Do 2º cliente em diante, assine o Starter de 5 marcas e pague com a recorrência."
     planoGratis: "limitado"
     limiteGratis: "1 marca/perfil, com funções básicas de agendamento e métricas"
-    planoPago: "a partir de ~US$18/mês (planos variam por número de marcas e recursos)"
-    verificadoEm: "2026-09-16"
+    planoPago: "Starter 5 marcas: €20 ou US$25/mês (anual: €16 ou US$20). Starter 10 marcas: €37 ou US$45/mês. Cobrança em euro/dólar, sem preço em reais."
+    verificadoEm: "2026-12-18"
     tutoriais: []
 
   - nome: "Meta Business Suite"
