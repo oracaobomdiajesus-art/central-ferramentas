@@ -530,6 +530,24 @@ itens:
     verificadoEm: "2026-12-18"
     tutoriais: []
 
+  - nome: "Gemini (Nano Banana)"
+    tipo: "Plataforma"
+    funcao: "Gerar e editar imagens com IA"
+    descricao: "O Nano Banana, dentro do Gemini, gera e edita imagens a partir de uma foto de referência do cliente (ajusta fundo, luz e cenário). É a IA de imagem indicada para começar. Regra do curso: use IA nas postagens e produtos, revise o texto dentro da imagem (a IA erra, corrija no Canva) e não use IA na galeria do perfil nem para foto de comida."
+    link: "https://gemini.google.com"
+    projetos:
+      - "GMN"
+    etapas:
+      - "3 - Catálogo de produtos"
+      - "5 - Postagens"
+    assinatura: "Grátis basta"
+    condicaoAssinatura: "Comece no grátis (tem limite diário de imagens, que o Google muda com frequência). Assine o Google AI Plus quando bater o limite com 2 ou 3 clientes. Confira o preço atual no site."
+    planoGratis: "limitado"
+    limiteGratis: "gera e edita imagens com limite diário"
+    planoPago: "Google AI Plus custou R$ 24,99/mês no lançamento no Brasil — conferir no site"
+    verificadoEm: "2026-12-18"
+    tutoriais: []
+
   - nome: "Higgsfield"
     tipo: "Plataforma"
     funcao: "IA de imagem e vídeo (vários modelos)"
