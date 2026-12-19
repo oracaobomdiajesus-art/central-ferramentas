@@ -516,7 +516,7 @@ itens:
   - nome: "Planilha [GMN] ATIVIDADES - 2026"
     tipo: "Planilha"
     funcao: "Atividades recorrentes dos clientes"
-    descricao: "Controle das atividades recorrentes de cada cliente."
+    descricao: "Controle das atividades de cada cliente, mês a mês, igual ao modelo do curso (20 atividades, semanas e legenda). Falta o bloco OTIMIZAÇÃO ÚNICA ao lado do bloco RECORRENTES."
     link: "https://docs.google.com/spreadsheets/d/1j8-VT3vNHCyYe5HylXi3R1RPzPINHXJ38lcJtwCp9Xk/edit"
     projetos:
       - "GMN"
@@ -528,6 +528,94 @@ itens:
     limiteGratis: ""
     planoPago: ""
     verificadoEm: "2026-12-18"
+    tutoriais: []
+
+  - nome: "Modelo de briefing — Informações GMN"
+    tipo: "Template"
+    funcao: "Ficha de informações do cliente"
+    descricao: "Ficha do curso para preencher com os dados do cliente: nome, ID e link do perfil, endereço, telefone, WhatsApp, categorias, horários, site, redes sociais, descrição, rodapé e serviços com palavras-chave. Material de aula: faça uma cópia para o seu Drive antes de usar, sem editar o original."
+    link: "https://docs.google.com/document/d/16P-NM2c-yitkZor4YY2r7Nk4NtHNxUfWjQT4sQdtHOQ/edit"
+    projetos:
+      - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Material de aula. Copie para o seu Drive antes de usar."
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-19"
+    tutoriais: []
+
+  - nome: "Trello — quadro ORGANIZAÇÃO"
+    tipo: "Template"
+    funcao: "Quadro semanal de todos os clientes"
+    descricao: "Quadro geral semanal: etapas, copy, arte, aprovação e postagens de todos os clientes. Seu quadro, baseado no modelo do curso."
+    link: "https://trello.com/b/IIyvxTEh/organiza%C3%A7%C3%A3o"
+    projetos:
+      - "GMN"
+    etapas:
+      - "Execuções semanais e mensais"
+      - "5 - Postagens"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Seu quadro no Trello."
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-19"
+    tutoriais: []
+
+  - nome: "Trello — [MODELO CLIENTES]"
+    tipo: "Template"
+    funcao: "Quadro modelo por cliente"
+    descricao: "Use Copiar quadro e renomeie para cada cliente novo (ex.: 01 - Nome do cliente). Seu quadro, baseado no modelo do curso."
+    link: "https://trello.com/b/sy5egnyP/modelo-clientes"
+    projetos:
+      - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Seu quadro no Trello."
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-19"
+    tutoriais: []
+
+  - nome: "Trello — funil CLIENTES GOOGLE MEU NEGÓCIO"
+    tipo: "Template"
+    funcao: "Funil da prospecção ao pós-venda"
+    descricao: "Funil de clientes: da prospecção ao pós-venda. Clientes recorrentes ficam em controle à parte, na planilha de atividades."
+    link: "https://trello.com/b/whAMAIdt/clientes-google-meu-neg%C3%B3cio"
+    projetos:
+      - "GMN"
+    etapas:
+      - "Prospecção e venda"
+      - "Fechamento e contrato"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Seu quadro no Trello."
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-19"
+    tutoriais: []
+
+  - nome: "Materiais de aula (pasta Diretório GMN no Drive)"
+    tipo: "Template"
+    funcao: "Arquivos do treinamento do executor"
+    descricao: "Pasta do Drive com os PDFs do curso: lista de arquivos modelo e o roteiro do Treinamento do Executor Ajudante (operacional)."
+    link: "https://drive.google.com/drive/folders/1xEWhmBfdQagaQkpYnnloj6M9s9p6WI9a"
+    projetos:
+      - "GMN"
+    etapas:
+      - "1 - Planejamento e coleta de dados"
+      - "Execuções semanais e mensais"
+    assinatura: "Já tenho"
+    condicaoAssinatura: "Pasta no seu Drive."
+    planoGratis: "ilimitado"
+    limiteGratis: ""
+    planoPago: ""
+    verificadoEm: "2026-12-19"
     tutoriais: []
 
   - nome: "Gemini (Nano Banana)"
