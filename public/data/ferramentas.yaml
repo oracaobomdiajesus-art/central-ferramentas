@@ -516,7 +516,7 @@ itens:
   - nome: "Planilha [GMN] ATIVIDADES - 2026"
     tipo: "Planilha"
     funcao: "Atividades recorrentes dos clientes"
-    descricao: "Controle das atividades de cada cliente, mês a mês, igual ao modelo do curso (20 atividades, semanas e legenda). Falta o bloco OTIMIZAÇÃO ÚNICA ao lado do bloco RECORRENTES."
+    descricao: "Controle das atividades de cada cliente, mês a mês, igual ao modelo do curso (20 atividades, semanas e legenda). Tem os dois blocos lado a lado: RECORRENTES e OTIMIZAÇÃO ÚNICA. Está na pasta Diretório GMN do Drive."
     link: "https://docs.google.com/spreadsheets/d/1j8-VT3vNHCyYe5HylXi3R1RPzPINHXJ38lcJtwCp9Xk/edit"
     projetos:
       - "GMN"
